@@ -1,0 +1,6 @@
+bin/
+venv/
+models/
+videos/
+__pycache__/
+.DS_Store
