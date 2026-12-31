@@ -10,7 +10,7 @@ These are short notes in my own words. Watch the video for the full show. This i
 
 - The host reads the recent rise in the NIFTY index as weak, and expects lower prices while it stays under a trend line near 25,800.
 - He sets aside most of his usual data for the day, because it was the last expiry of the year and expiry distorts it.
-- He shares a viewer's chart and calls it interesting. He does not adopt its levels.
+- He shares a viewer's chart and calls it interesting.
 
 ## What the captions alone would have got wrong
 
@@ -24,5 +24,5 @@ The first one matters most. A summary made from captions alone would report the 
 
 ## What only the screen shows
 
-- The spreadsheet row where he writes his verdict.
+- What he types in his spreadsheet. The last line, his verdict, was not in the frames I took. I read it from the next day's show, where the row is still visible.
 - The exact levels drawn on the viewer's chart.

@@ -40,10 +40,10 @@ YouTube link ─> ytgrab.py ─┬─> captions (by a person > automatic > local
 
 ## Set up
 
-You need Python 3, `yt-dlp` and `ffmpeg`. On a Mac:
+You need Python 3, `yt-dlp` and `ffmpeg`. YouTube also needs `deno`, which `yt-dlp` uses to read some videos. On a Mac:
 
 ```sh
-brew install yt-dlp ffmpeg
+brew install yt-dlp ffmpeg deno
 git clone https://github.com/saga-of-thakar/youtube-context-transcripts
 cd youtube-context-transcripts
 python3 ytgrab.py "https://www.youtube.com/watch?v=..." --frames 24
